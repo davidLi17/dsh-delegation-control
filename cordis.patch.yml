@@ -1,0 +1,6 @@
+# A patch name is an identity assertion; select this provider using its own row.
+- id: subagent
+  disabled: true
+- insert:
+    - id: delegation-controlled-subagents
+      name: dsh-delegation-control
