@@ -2,3 +2,4 @@ node_modules/
 lib/
 *.tgz
 .cache/
+.DS_Store
